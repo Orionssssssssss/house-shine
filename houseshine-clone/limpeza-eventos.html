@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limpeza de Eventos — House Shine</title>
+<meta name="description" content="Equipes de limpeza para eventos residenciais e corporativos: pré-evento, durante e pós-evento, com número de profissionais e horários definidos pelo porte do evento.">
+<meta name="theme-color" content="#025669">
+<meta property="og:title" content="Limpeza de Eventos — House Shine">
+<meta property="og:description" content="Equipes de limpeza para eventos residenciais e corporativos: pré-evento, durante e pós-evento, com número de profissionais e horários definidos pelo porte do evento.">
+<meta property="og:type" content="website">
+<link rel="icon" href="imagens/logo-icon-hs.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 20V4h9v16"/><path d="M13 9h7v11"/><path d="M7 7.5h3M7 11h3M7 14.5h3M16 12h1.5M16 15.5h1.5M7 20v-2.5h3V20"/></symbol>
+  <symbol id="i-roller" viewBox="0 0 24 24"><rect x="3" y="4" width="13" height="6" rx="1.5"/><path d="M16 7h3a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-6v3"/><rect x="10.5" y="16" width="5" height="5" rx="1"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M3.5 4h3l1 9a2.5 2.5 0 0 0 2.5 2.2h.5"/><path d="M20.5 4h-3l-1 9a2.5 2.5 0 0 1-2.5 2.2H13"/><path d="M7 17.5h4M9 17.5V21M15 17.5h4M17 17.5V21"/></symbol>
+  <symbol id="i-couch" viewBox="0 0 24 24"><path d="M4 12V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><rect x="2" y="12" width="20" height="5" rx="1.6"/><path d="M6 17v2M18 17v2"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="12" cy="7" r="2.6"/><circle cx="5" cy="10" r="2.2"/><circle cx="19" cy="10" r="2.2"/><path d="M7.4 19.5v-1.2a4.6 4.6 0 0 1 9.2 0v1.2"/><path d="M2 18.5v-.8a3 3 0 0 1 3.4-3"/><path d="M22 18.5v-.8a3 3 0 0 0-3.4-3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.5-6.2 6.5-11A6.5 6.5 0 0 0 5.5 10c0 4.8 6.5 11 6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16" rx="2"/><path d="M9 4.5V3.6A1.1 1.1 0 0 1 10.1 2.5h3.8A1.1 1.1 0 0 1 15 3.6v.9"/><path d="M9 12.5l2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><path d="m12 2.8 2.2 1.6 2.7-.1 1 2.5 2.2 1.6-.8 2.6.8 2.6-2.2 1.6-1 2.5-2.7-.1L12 21.2l-2.2-1.6-2.7.1-1-2.5-2.2-1.6.8-2.6-.8-2.6L4.1 8.4l1-2.5 2.7.1Z"/><path d="m9.2 12.1 2 2 3.6-3.8"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="m13.5 6.5 6 5.5-6 5.5"/></symbol>
+  <symbol id="i-chev-left" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+  <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+  <symbol id="i-chev-down" viewBox="0 0 24 24"><path d="m5 9.5 7 7 7-7"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9.5 6.5C6.4 8 4.8 10.6 4.8 14c0 2.1 1.2 3.5 3 3.5 1.7 0 2.9-1.2 2.9-2.8 0-1.6-1.1-2.7-2.6-2.7-.3 0-.6 0-.8.1.4-1.6 1.5-2.9 3.1-3.8ZM19 6.5c-3.1 1.5-4.7 4.1-4.7 7.5 0 2.1 1.2 3.5 3 3.5 1.7 0 2.9-1.2 2.9-2.8 0-1.6-1.1-2.7-2.6-2.7-.3 0-.6 0-.8.1.4-1.6 1.5-2.9 3.1-3.8Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5Z"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.5L3.5 20.5l1.4-4.5a8.4 8.4 0 1 1 15.6-4.4Z"/><path d="M9.2 8.4c-.3 0-.6.1-.9.4-.3.3-.8.9-.8 1.9s.6 2 1.5 3c1 1.3 2.3 2 3.2 2.3.9.3 1.4.2 1.9 0 .5-.2.8-.7.9-1.1.1-.3.1-.6 0-.7l-1.6-.7c-.2-.1-.4 0-.5.1l-.5.6c-.1.1-.3.2-.4.1-.4-.2-1-.5-1.5-1.1-.4-.5-.6-1-.6-1.2 0-.1.1-.2.2-.3l.5-.5c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.2-.2-.3-.4-.3Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.4a11 11 0 0 0 5.1 5.1l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.8 6.6 8.2 6 8.2-6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4"/><path d="m5.5 10.5 6.5-6.5 6.5 6.5"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="3.4"/><path d="m10.2 9.4 5 2.6-5 2.6Z"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M14.4 8.4h1.8V5.6h-2a3.4 3.4 0 0 0-3.4 3.4v1.9H8.6v2.8h2.2V20h3v-6.3h2.1l.4-2.8h-2.5V9.3c0-.5.2-.9.6-.9Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4.6"/><circle cx="12" cy="12" r="3.9"/><circle cx="17.1" cy="6.9" r="1.1"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.6 10v7M7.6 7.3v.1"/><path d="M11.6 17v-4a2.4 2.4 0 0 1 4.8 0v4"/><path d="M11.6 10v7"/></symbol>
+  <symbol id="i-copyright" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M14.8 9.6a3.6 3.6 0 0 0-5.4.4 3.6 3.6 0 0 0 0 4 3.6 3.6 0 0 0 5.4.4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l4 4 7.5-7.5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 14v.01"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></symbol>
+</svg>
+
+<header class="site-head" id="topo">
+  <div class="site-head__bar">
+    <nav class="nav" aria-label="Principal">
+      <a class="logo" href="index.html"><img src="imagens/logo-hs-horizontal.jpg" width="210" height="60" alt="House Shine"></a>
+      <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+      <ul class="nav__list" id="menu-principal">
+        <li><a class="nav__link" href="index.html">Início</a></li>
+        <li class="dropdown">
+          <button class="nav__link dropdown__toggle" type="button" aria-expanded="false" aria-controls="dropdown-servicos">Serviços <svg class="i i--14"><use href="#i-chev-down"/></svg></button>
+          <div class="dropdown__panel" id="dropdown-servicos">
+            <div class="dropdown__col">
+              <h4>Para sua casa</h4>
+              <a href="limpeza-residencial.html">Limpeza Residencial</a>
+              <a href="limpeza-residencial.html#profunda">Limpeza Profunda</a>
+              <a href="limpeza-residencial.html#mudanca">Pré e Pós-Mudança</a>
+              <a href="lavagem-higienizacao-de-estofados.html">Higienização de Estofados</a>
+            </div>
+            <div class="dropdown__col">
+              <h4>Para sua empresa</h4>
+              <a href="limpeza-comercial.html">Limpeza Comercial</a>
+              <a href="limpeza-comercial.html#escritorios">Escritórios e Salas</a>
+              <a href="limpeza-comercial.html#lojas">Lojas e Comércio</a>
+              <a href="limpeza-comercial.html#academias">Academias</a>
+              <a href="limpeza-comercial.html#clinicas">Consultórios e Clínicas</a>
+              <a href="limpeza-comercial.html#condominios">Condomínios</a>
+              <a href="limpeza-eventos.html">Eventos</a>
+              <a href="terceirizacao-de-servico-de-limpeza.html">Terceirização de Serviços</a>
+            </div>
+            <div class="dropdown__col">
+              <h4>Especializados</h4>
+              <a href="limpeza-pos-obra.html">Limpeza Pós-Obra</a>
+            </div>
+          </div>
+        </li>
+        <li><a class="nav__link" href="index.html#como-funciona">Como funciona</a></li>
+        <li><a class="nav__link" href="index.html#sobre">Quem somos</a></li>
+        <li><a class="nav__link" href="index.html#contato" data-servico="Trabalhe conosco">Trabalhe conosco</a></li>
+        <li><a class="nav__link" href="https://franquia.houseshine.com.br/" target="_blank" rel="noopener">Franquia</a></li>
+        <li><a class="nav__cta" href="#contato">Solicitar Orçamento</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="page-hero" style="background-image:linear-gradient(96deg,rgba(2,86,105,.97),rgba(1,105,128,.45)),url('imagens/bg-limpeza-detalhada.png')">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Navegação">
+        <a href="index.html">Início</a><svg class="i i--14"><use href="#i-chev-right"/></svg>
+        <a href="index.html#servicos">Serviços</a><svg class="i i--14"><use href="#i-chev-right"/></svg>
+        <span aria-current="page">Limpeza de Eventos</span>
+      </nav>
+      <h1 class="page-hero__title">Limpeza<br><strong>de Eventos</strong></h1>
+      <p class="page-hero__lead">Suporte operacional completo para festas e eventos. A House Shine oferece equipes de limpeza para eventos residenciais e corporativos, com atendimento preparado para atuar antes, durante e após a realização.</p>
+      <a class="btn btn--ghost" href="#contato" data-servico="Limpeza de Eventos">Solicitar Orçamento para Evento <svg class="i"><use href="#i-arrow-right"/></svg></a>
+    </div>
+  </section>
+
+  <section class="section" id="modalidades-evento" aria-labelledby="evento-titulo">
+    <div class="wrap">
+      <header class="sect-head sect-head--center">
+        <p class="eyebrow">Modalidades de atendimento</p>
+        <h2 class="sect-head__title" id="evento-titulo">Antes, durante e <strong>depois do evento</strong></h2>
+        <p class="sect-head__sub">O número de profissionais, os horários e as áreas atendidas são definidos conforme o porte do evento, a duração, o fluxo de convidados e o local.</p>
+      </header>
+      <ul class="servicos__grid servicos__grid--detail">
+        <li class="servico servico--detail" data-reveal style="--d:0ms">
+          <div class="servico__content">
+            <span class="servico__icon"><svg class="i"><use href="#i-clock"/></svg></span>
+            <h3 class="servico__title">Pré-evento (montagem)</h3>
+            <p>Limpeza prévia do espaço, recepção, sanitários e áreas de circulação antes da chegada dos convidados.</p>
+            <a class="servico__link" href="#contato" data-servico="Limpeza de Eventos">Solicitar orçamento <svg class="i"><use href="#i-arrow-right"/></svg></a>
+          </div>
+        </li>
+        <li class="servico servico--detail" data-reveal style="--d:80ms">
+          <div class="servico__content">
+            <span class="servico__icon"><svg class="i"><use href="#i-team"/></svg></span>
+            <h3 class="servico__title">Durante o evento</h3>
+            <p>Manutenção discreta de banheiros, reposição de insumos e recolhimento contínuo de resíduos.</p>
+            <a class="servico__link" href="#contato" data-servico="Limpeza de Eventos">Solicitar orçamento <svg class="i"><use href="#i-arrow-right"/></svg></a>
+          </div>
+        </li>
+        <li class="servico servico--detail" data-reveal style="--d:160ms">
+          <div class="servico__content">
+            <span class="servico__icon"><svg class="i"><use href="#i-check"/></svg></span>
+            <h3 class="servico__title">Pós-evento (desmontagem)</h3>
+            <p>Limpeza pesada e recolhimento de materiais ao final do evento para devolução do local limpo.</p>
+            <a class="servico__link" href="#contato" data-servico="Limpeza de Eventos">Solicitar orçamento <svg class="i"><use href="#i-arrow-right"/></svg></a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--paper" id="evento-estrutura" aria-labelledby="evento-estrutura-titulo">
+    <div class="wrap split">
+      <div class="split__text" data-reveal>
+        <p class="eyebrow">Planejamento</p>
+        <h2 id="evento-estrutura-titulo">Equipe dimensionada pelo porte do evento</h2>
+        <p>Recepção, sanitários, áreas de circulação e o salão em si entram no planejamento. A unidade da sua região define quantas profissionais atuam, em quais horários e por quanto tempo, para que o local esteja pronto antes da chegada e limpo depois da saída dos convidados.</p>
+        <div class="note"><strong>Como pedir:</strong> informe o tipo de evento, o local, a data, o horário de início e término e uma estimativa de convidados. Com isso a unidade monta a proposta.</div>
+        <a class="btn btn--line" href="#contato" data-servico="Limpeza de Eventos">Pedir proposta para o evento</a>
+      </div>
+      <div class="split__media" data-reveal style="--d:120ms">
+        <img src="imagens/bg-limpeza-detalhada.png" width="1200" height="800" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+  <section class="contato" id="contato" aria-labelledby="contato-titulo">
+    <div class="wrap contato__grid">
+      <div class="contato__intro" data-reveal>
+        <p class="eyebrow">Orçamento sem compromisso</p>
+        <h2 class="contato__title" id="contato-titulo">Conte o que você precisa.<br><strong>A unidade da sua região responde.</strong></h2>
+        <p class="contato__lead">Informe o CEP e o tipo de serviço. A unidade responsável pela sua região entra em contato pelo WhatsApp para combinar escopo, agenda e formas de pagamento.</p>
+        <ul class="contato__list">
+          <li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+551126267345">+55 11 2626-7345</a></li>
+          <li><svg class="i"><use href="#i-whatsapp"/></svg><a href="https://api.whatsapp.com/send/?phone=5511961717784&amp;text=Quero+fazer+um+or%C3%A7amento+gr%C3%A1tis%21&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">11 96171-7784</a></li>
+          <li><svg class="i"><use href="#i-mail"/></svg><a href="mailto:centraldeatendimento@houseshine.com.br">centraldeatendimento@houseshine.com.br</a></li>
+        </ul>
+      </div>
+      <form class="form" id="form-orcamento" novalidate data-reveal style="--d:120ms">
+        <div class="form__row">
+          <label class="field"><span class="field__label">Nome</span><input type="text" name="nome" autocomplete="name" placeholder="Como podemos te chamar" required><span class="field__error" data-error-for="nome"></span></label>
+          <label class="field"><span class="field__label">WhatsApp</span><input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000" required><span class="field__error" data-error-for="whatsapp"></span></label>
+        </div>
+        <div class="form__row">
+          <label class="field"><span class="field__label">CEP do atendimento</span><input type="text" name="cep" autocomplete="postal-code" inputmode="numeric" placeholder="00000-000" maxlength="9" required><span class="field__error" data-error-for="cep"></span></label>
+          <label class="field"><span class="field__label">Serviço</span><select name="servico" required><option value="">Selecione</option><option>Limpeza de Eventos</option><option>Limpeza Comercial</option><option>Limpeza Pós-Obra</option><option>Terceirização de Serviços</option></select><span class="field__error" data-error-for="servico"></span></label>
+        </div>
+        <label class="field"><span class="field__label">Detalhes <span class="field__hint">(opcional)</span></span><textarea name="detalhes" rows="3" placeholder="Metragem, número de ambientes, data desejada…"></textarea></label>
+        <button class="btn btn--solid btn--block" type="submit">Enviar pedido de orçamento</button>
+        <p class="form__note">Seus dados são usados apenas para retorno do orçamento pela unidade da sua região.</p>
+        <div class="form__success" id="form-success" role="status" hidden><strong>Pedido registrado.</strong><p data-success-text></p></div>
+      </form>
+    </div>
+  </section></main></main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__col"><h3>Sobre nós</h3><p><a href="index.html#sobre">Quem somos</a></p><p><a href="https://franquia.houseshine.com.br/" target="_blank" rel="noopener">Seja um franqueado</a></p><p><a href="index.html#contato" data-servico="Trabalhe conosco">Trabalhe conosco</a></p><p><a href="index.html#contato" data-servico="Área do franqueado">Área do franqueado</a></p></div>
+    <div class="footer__col"><h3>Para sua casa</h3><p><a href="limpeza-residencial.html">Limpeza residencial</a></p><p><a href="lavagem-higienizacao-de-estofados.html">Higienização de estofados</a></p><p><a href="limpeza-pos-obra.html">Limpeza pós-obra</a></p><p><a href="limpeza-residencial.html#mudanca">Pré e pós-mudança</a></p></div>
+    <div class="footer__col"><h3>Para sua empresa</h3><p><a href="limpeza-comercial.html">Limpeza comercial</a></p><p><a href="limpeza-comercial.html#escritorios">Escritórios e salas</a></p><p><a href="limpeza-comercial.html#lojas">Lojas e comércio</a></p><p><a href="limpeza-comercial.html#academias">Academias</a></p><p><a href="limpeza-comercial.html#clinicas">Consultórios e clínicas</a></p><p><a href="limpeza-comercial.html#condominios">Condomínios</a></p><p><a href="limpeza-eventos.html">Eventos</a></p><p><a href="terceirizacao-de-servico-de-limpeza.html">Terceirização de serviços</a></p></div>
+    <div class="footer__col"><h3>Atendimento e suporte</h3><p class="footer__strong"><svg class="i"><use href="#i-phone"/></svg><a href="tel:+551126267345">+55 11 2626-7345</a></p><p class="footer__strong"><svg class="i"><use href="#i-whatsapp"/></svg><a href="https://api.whatsapp.com/send/?phone=5511961717784&amp;text=Quero+fazer+um+or%C3%A7amento+gr%C3%A1tis%21&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener">11 96171-7784</a></p><p class="footer__strong"><svg class="i"><use href="#i-mail"/></svg><a href="mailto:centraldeatendimento@houseshine.com.br">centraldeatendimento@houseshine.com.br</a></p><p><a href="index.html#contato">Solicitar orçamento grátis</a></p></div>
+  </div>
+  <div class="wrap footer__bottom">
+    <div class="footer__brands"><img src="imagens/logos-todos-grupo-horizontal.png" width="500" height="150" alt="Marcas do Grupo Ideal People" loading="lazy"></div>
+    <div class="footer__social"><h4>Siga nossas redes</h4><div class="social"><a href="https://www.youtube.com/channel/UCbuUqcnLH8zUST4JCDc4wGw" target="_blank" rel="noopener" aria-label="YouTube"><svg class="i"><use href="#i-youtube"/></svg></a><a href="https://www.facebook.com/HouseShineBrasil" target="_blank" rel="noopener" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg></a><a href="https://www.instagram.com/houseshinebr/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a><a href="https://www.linkedin.com/in/hsbrasil/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a></div></div>
+  </div>
+  <div class="footer__copy"><p><svg class="i i--14"><use href="#i-copyright"/></svg> 2026 House Shine. Todos os direitos reservados.</p></div>
+</footer>
+
+<div class="fixed-actions"><a class="fixed-actions__wa" href="https://api.whatsapp.com/send/?phone=5511961717784&amp;text=Quero+fazer+um+or%C3%A7amento+gr%C3%A1tis%21&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg class="i"><use href="#i-whatsapp"/></svg></a><button class="fixed-actions__top" type="button" id="backToTop" aria-label="Voltar ao topo" hidden><svg class="i"><use href="#i-arrow-up"/></svg></button></div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
